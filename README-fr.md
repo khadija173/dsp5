@@ -1,26 +1,29 @@
-# Images
+# Cours
 
-Ce dossier contient les schémas, graphiques, captures d’écran et ressources visuelles utilisées dans le cours.
+Ce dossier est destiné aux supports de cours, aux diapositives et aux notes de soutien utilisées tout au long du cours de DSP.
 
 ## Objectif
 
-Utilisez ce dossier pour :
-- des graphiques de signaux
-- des courbes de réponse fréquentielle
-- des schémas de filtres
-- des schémas de blocs
-- des captures d’écran et visuels de laboratoire
+Utilisez ce dossier pour stocker :
+- les diapositives de cours
+- des fichiers de notes complémentaires
+- des explications conceptuelles
+- des formules et démonstrations
+- des schémas et résumés visuels
 
-## Organisation recommandée
+## Structure recommandée
 
-Regroupez les images par thème ou par semaine, par exemple :
+Organisez le contenu par semaine ou par thème, par exemple :
 
-- echantillonnage/
-- convolution/
-- fft/
-- filtres/
-- stm32/
+- semaine_01_introduction/
+- semaine_02_signaux_complexes/
+- semaine_04_convolution/
+- semaine_08_fft/
+
+## Utilisation recommandée
+
+Avant chaque cours ou séance de laboratoire, révisez le contenu associé et les exemples de notebook correspondants dans le dépôt.
 
 ## Remarques
 
-Gardez les noms de fichiers cohérents pour qu’ils soient faciles à référencer dans les notebooks, diapositives et rapports.
+Ce dossier doit contenir les supports destinés à l’enseignant ainsi que les notes de cours destinées aux étudiants pour expliquer les thèmes du programme.
