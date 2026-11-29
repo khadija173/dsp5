@@ -1,27 +1,30 @@
-# Images
+# Lectures
 
-This folder stores diagrams, plots, screenshots, and visual resources used in the course.
+This folder is intended for lecture materials, slide decks, and supporting notes used throughout the DSP course.
 
 ## Purpose
 
-Use this folder for:
-- signal plots
-- frequency response graphs
-- filter diagrams
-- block diagrams
-- screenshots and lab visuals
+Use this folder to store:
+- lecture slides
+- additional note files
+- conceptual explanations
+- formulas and derivations
+- diagrams and visual summaries
 
-## Suggested organization
+## Suggested structure
 
-Group images by topic or week, for example:
+Organize content by week or topic, for example:
 
-- sampling/
-- convolution/
-- fft/
-- filters/
-- stm32/
+- week_01_introduction/
+- week_02_complex_signals/
+- week_04_convolution/
+- week_08_fft/
+
+## Recommended use
+
+Before each class or lab session, review the related lecture content and matching notebook examples in the repository.
 
 ## Notes
 
-Keep image files named consistently so they are easy to reference from notebooks, slides, and reports.
+This folder should contain the instructor-facing teaching materials and the student-facing lecture notes used to explain the DSP topics in the syllabus.
 
