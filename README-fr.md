@@ -1,61 +1,81 @@
-# Notebooks
+# Formation en Traitement du Signal Numérique (DSP)
 
-Ce dossier contient les notebooks Jupyter utilisés tout au long du cours de DSP.
+![License](https://img.shields.io/badge/License-Educational-blue)
+![Python](https://img.shields.io/badge/Python-3.10+-green)
+![STM32](https://img.shields.io/badge/STM32-CMSIS--DSP-orange)
+![Durée](https://img.shields.io/badge/Durée-14%20semaines-red)
 
-## Objectif
+## Vue d’ensemble
 
-Les notebooks sont les principaux supports d’apprentissage pratiques du cours. Ils servent à :
-- expliquer les concepts théoriques de manière visuelle
-- expérimenter la génération et le traitement des signaux
-- tester des algorithmes en Python
-- tracer et analyser les résultats en domaine fréquentiel
-- accompagner les cours, ateliers et devoirs
+Une formation pratique de 14 semaines en traitement du signal numérique, couvrant la théorie, l’implémentation en Python et le DSP embarqué avec STM32.
 
-## Méthode de travail recommandée
+## Structure du cours
 
-1. Lisez le sujet du syllabus ou les notes de cours associées.
-2. Ouvrez le notebook correspondant à la semaine.
-3. Exécutez les cellules dans l’ordre.
-4. Modifiez les exemples pour tester vos propres signaux ou paramètres.
-5. Utilisez les résultats pour compléter les devoirs et projets.
+```text
+Semaines 1-2   Fondements
+Semaines 3-4   Échantillonnage et systèmes LTI
+Semaines 5-6   Analyse fréquentielle (Z, DTFT, DFT, FFT) partie 1
+Semaine 7      Évaluation intermédiaire
+Semaines 8-10  Analyse fréquentielle et filtres numériques
+Semaine 11     CMSIS-DSP STM32 et DSP embarqué
+Semaines 12-13 Évaluation pratique
+Semaine 14     Révision finale et conclusion du projet
+```
 
-## Convention de nommage des notebooks
+## Pour commencer
 
-Les fichiers sont organisés par semaine ou par thème, par exemple :
+Suivez [SETUP-fr.md](./SETUP-fr.md) pour créer l’environnement Python et installer les dépendances.
+Exécutez `python scripts/validate_notebooks.py` avant de publier des modifications de notebooks.
 
-- dsp_notes_week01.ipynb
-- dsp_notes_week02.ipynb
-- dsp_notes_week03.ipynb
-- dsp_week1.ipynb
+## Structure du dépôt
 
-## Index hebdomadaire
+```text
+.
+├── syllabus/
+├── lectures/
+├── workshops/
+├── homework/
+├── projects/
+├── notebooks/
+├── stm32/
+├── images/
+└── references/
+```
 
-| Semaine | Notebook | Rôle |
+## Parcours hebdomadaire
+
+| Semaine | Notebook principal | Pratique / évaluation |
 |---|---|---|
-| 1 | `dsp_notes_week01.ipynb` | Introduction au DSP |
-| 2 | `dsp_notes_week02.ipynb` | Nombres complexes et sinusoïdes |
-| 3 | `dsp_notes_week03.ipynb` | Échantillonnage et CAN |
-| 4 | `dsp_notes_week04.ipynb` | Systèmes LTI et convolution |
-| 5 | `dsp_notes_week05.ipynb` | Transformée en Z |
-| 6 | `dsp_notes_week06.ipynb` | Analyse de Fourier |
-| 7 | `dsp_notes_week07.ipynb` | Évaluation intermédiaire |
-| 8 | `dsp_notes_week08.ipynb` et `dsp_notes_week08_practice.ipynb` | TFD/FFT et pratique RIF |
-| 9 | `dsp_notes_week09.ipynb` et `dsp_notes_week09_practice.ipynb` | Filtres RII et pratique |
-| 10 | `dsp_notes_week10.ipynb` et `dsp_notes_week10_practice.ipynb` | Implémentation des filtres |
-| 11 | `dsp_notes_week11.ipynb` | DSP embarqué et CMSIS-DSP |
-| 11 complément | `dsp_notes_week_supp.ipynb` | Exemples STM32 et embarqués supplémentaires |
-| 12 | `dsp_notes_week12.ipynb` | Évaluation pratique – Partie 1 |
-| 13 | `dsp_notes_week13.ipynb` | Évaluation pratique – Partie 2 |
-| 14 | `dsp_notes_week14.ipynb` | Révision finale et projet |
+| 1 | [dsp_notes_week01.ipynb](./notebooks/dsp_notes_week01.ipynb) | Introduction et applications |
+| 2 | [dsp_notes_week02.ipynb](./notebooks/dsp_notes_week02.ipynb) | [Exercices semaines 1–2](./homework/hw_weeks_1_2.ipynb) |
+| 3 | [dsp_notes_week03.ipynb](./notebooks/dsp_notes_week03.ipynb) | Échantillonnage et CAN |
+| 4 | [dsp_notes_week04.ipynb](./notebooks/dsp_notes_week04.ipynb) | Systèmes LTI et convolution |
+| 5 | [dsp_notes_week05.ipynb](./notebooks/dsp_notes_week05.ipynb) | Transformée en Z |
+| 6 | [dsp_notes_week06.ipynb](./notebooks/dsp_notes_week06.ipynb) | Analyse de Fourier |
+| 7 | [dsp_notes_week07.ipynb](./notebooks/dsp_notes_week07.ipynb) | QCM intermédiaire de 40 questions |
+| 8 | [dsp_notes_week08.ipynb](./notebooks/dsp_notes_week08.ipynb) | [Pratique RIF](./notebooks/dsp_notes_week08_practice.ipynb) |
+| 9 | [dsp_notes_week09.ipynb](./notebooks/dsp_notes_week09.ipynb) | [Pratique RII](./notebooks/dsp_notes_week09_practice.ipynb) |
+| 10 | [dsp_notes_week10.ipynb](./notebooks/dsp_notes_week10.ipynb) | [Pratique d’implémentation](./notebooks/dsp_notes_week10_practice.ipynb) |
+| 11 | [dsp_notes_week11.ipynb](./notebooks/dsp_notes_week11.ipynb) | [Complément DSP embarqué](./notebooks/dsp_notes_week_supp.ipynb) |
+| 12 | [dsp_notes_week12.ipynb](./notebooks/dsp_notes_week12.ipynb) | Évaluation pratique – Partie 1 |
+| 13 | [dsp_notes_week13.ipynb](./notebooks/dsp_notes_week13.ipynb) | Évaluation pratique – Partie 2 |
+| 14 | [dsp_notes_week14.ipynb](./notebooks/dsp_notes_week14.ipynb) | Révision finale et projet |
 
-## Contenu typique d’un notebook
+Les exemples [RIF STM32](./homework/stm32f407vg_fir_example.ipynb) et [RII STM32](./homework/stm32f407vg_iir_example.ipynb) complètent les semaines 11 à 13.
 
-- définitions et explications
-- exemples de code Python
-- graphiques et visualisations
-- expériences numériques
-- courts exercices
+## Outils
 
-## Remarques
+- Python
+- NumPy
+- SciPy
+- Matplotlib
+- Jupyter
+- STM32CubeIDE
+- CMSIS-DSP
+- Visual Studio Code
 
-Utilisez les notebooks comme compagnon pratique principal du cours. Ils sont conçus pour renforcer la théorie à travers l’expérimentation interactive.
+## Références recommandées
+
+- Oppenheim & Schafer
+- Proakis & Manolakis
+- Richard Lyons
